@@ -9,7 +9,7 @@ export const SITE_URL = "https://revolvergaming.com";
 export const SITE_NAME = "Revolver Gaming";
 
 export const SITE_DESCRIPTION =
-    "London-based games studio and game aggregation platform. Original HTML5 games, partner studios and a UK & MGA licensed engine — live in your lobby the same day.";
+    "London-based games studio and game aggregation platform. Original HTML5 games, partner studios and our own game engine — live in your lobby the same day.";
 
 const ORG_ID = `${SITE_URL}/#organization`;
 const CEO_ID = `${SITE_URL}/#ryan-lazarus`;

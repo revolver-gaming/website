@@ -84,7 +84,7 @@ export const RGS_ENGINE = [
     { title: "Built-in distribution", text: "Live integrations across leading operators and aggregators, ready the day you go live." },
     { title: "Infrastructure as code", text: "Spin up a new environment in half an hour. No manual builds, no drama." },
     { title: "A modern stack", text: "No legacy weight and no technical debt dragging the platform down." },
-    { title: "Regulated and ready", text: "UK & MGA licenced and live across major regulated markets, with per-licence config profiles." },
+    { title: "Regulated and ready", text: "Built for regulated markets, with per-licence config profiles." },
 ];
 
 export const GAP_ROUTES = [

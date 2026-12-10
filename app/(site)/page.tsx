@@ -64,7 +64,7 @@ export default async function Home() {
                         </div>
                     </div>
                     <div className="mini-stats" data-reveal>
-                        <div className="wordmark"><b>UKGC + MGA</b><span>Licensed &amp; compliant</span></div>
+                        <div className="wordmark"><b>Certified</b><span>RNG &amp; games</span></div>
                         <div><b>{games.length}+</b><span>Original games</span></div>
                         <div><b>{liveCount(originalGames)}+</b><span>Casual originals</span></div>
                         <div><b>{THIRD_PARTY_GAMES}</b><span>3rd-party games</span></div>

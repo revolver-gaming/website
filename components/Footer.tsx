@@ -49,7 +49,7 @@ export default async function Footer() {
                 <div className="footer-bar">
                     <p className="footer-legal">
                         {contact.license}{" "}
-                        <a href={contact.license_url} target="_blank" rel="noopener">UKGC register</a>.
+                        {contact.license_url && <><a href={contact.license_url} target="_blank" rel="noopener">Licence register</a>. </>}
                         We are committed to responsible gambling. 18+
                     </p>
                     <p>{contact.address.join(", ")}</p>

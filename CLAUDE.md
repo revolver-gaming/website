@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 The new public website for **revolvergaming.com** (replacing the old WordPress site and the earlier wireframe at games.platforms.revolvergaming.com/website). Revolver Gaming is **both**:
 
-- a **game studio** (RGS) — 31+ original HTML5 slots, real money / social / sweepstakes, UKGC licensed;
+- a **game studio** (RGS) — 31+ original HTML5 slots, real money / social / sweepstakes;
 - a **gaming aggregation platform** (GAP) — many third-party provider studios and a large roster of casino operators.
 
 **The mission of this site:** when a potential operator (a casino or a casino holding) sees it once, they should want Revolver in their portfolio. It must showcase our games, the GAP's capabilities and feature set, the speed and quality of our team and platform, and our scalability. The current features/capabilities content is thin — expanding it into something stunning is the active goal. When adding content or sections, always frame them for that operator audience: what we offer, how fast we integrate, how well we scale.
@@ -64,7 +64,7 @@ The nav's "Client login" links out to the existing client area, https://platform
 
 Pillar copy (titles, ledes, option cards, value props) lives in `lib/pillars.ts` and is shared by the nav and pillar pages. The homepage hero slides (`hero_slides`), the About page (`about_page`) and the Exclusives hero art (`exclusives_page`) are `site_content` JSON, edited in `/admin/hero`, `/admin/pages/about` and `/admin/pages/exclusives`. CMS titles mark their amber `<em>` part with `*asterisks*`, rendered by `components/Accent.tsx`. **Homepage section copy is Ryan's, taken verbatim from the wireframe** (latest: `revolver-gaming-redesign-v9.html`) — don't rewrite it; new sections need his words, not invented ones. Games, originals, news, operators, partner studios, stats and contact stay CMS-driven. Homepage order follows the wireframe: hero (rotating pillar slides + banner deck) → operator ticker → value props ("Tech that fires on every cylinder") → about → slots (with New/Flagship/Branded/Seasonal filters) → originals (featured title + spec cards) → RGS (two options, engine room, operator roster) → GAP (flow, for studios, for operators, studio roster) → exclusives (offer cards from `studio_offer` + "Name the game" banner) → news → contact.
 
-Visual system helpers in `globals.css`: `.art-bg` (blurred game art behind a section, via `--art`), `.art-peek`, `.dots-bg`, `.rings-bg`, `[data-reveal]` (scroll-in via `components/Reveal.tsx`). Don't claim licences we don't hold (the wireframe's "MGA" was dropped) and never publish invented testimonials.
+Visual system helpers in `globals.css`: `.art-bg` (blurred game art behind a section, via `--art`), `.art-peek`, `.dots-bg`, `.rings-bg`, `[data-reveal]` (scroll-in via `components/Reveal.tsx`). Don't claim licences we don't hold: since Dec 2026 we no longer supply the UK or MGA markets, so never claim UKGC or MGA licensing and never publish invented testimonials.
 
 ## Design language
 
